@@ -71,7 +71,7 @@ import os
 
 SENTENCE = (
     "LIDCOIN ($LID): the only asset fully backed by a Tupperware lid that "
-    "fits no container, and therefore fits every portfolio."
+    "fits no container, and therefore fits every portfolio — even yours."
 )
 
 
